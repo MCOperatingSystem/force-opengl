@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"package": "net.kinggregv.forceopengl.mixin",
+	"compatibilityLevel": "${java_level}",
+	"client": ["MinecraftMixin", "PreferredGraphicsApiMixin", "VideoSettingsScreenMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

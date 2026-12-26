@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "forceopengl",
+	"version": "${version}",
+	"name": "Force OpenGL",
+	"description": "Makes Minecraft always use OpenGL instead of Vulkan.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/force-opengl"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "client",
+	"mixins": ["forceopengl.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}"
+	}
+}

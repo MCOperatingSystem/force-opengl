@@ -1,0 +1,20 @@
+# One block per Minecraft version: the Fabric API its in-game check runs with and the Minecraft
+# version its jar accepts (fabric.mod.json "minecraft").
+deps.fabric_loader = "0.20.1"
+loomx.loom_version = "1.19-SNAPSHOT"
+
+["26.4.1"]
+deps.fabric_api = "0.170.1+26.4.1"
+mod.mc_compat = "26.4.1"
+
+["26.4"]
+deps.fabric_api = "0.169.4+26.4"
+mod.mc_compat = "26.4"
+
+["26.3"]
+deps.fabric_api = "0.169.4+26.3"
+mod.mc_compat = "26.3"
+
+["26.2"]
+deps.fabric_api = "0.161.2+26.2"
+mod.mc_compat = "26.2"
